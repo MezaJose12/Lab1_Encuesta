@@ -48,3 +48,4 @@ Usé Claude (Anthropic) como asistente para este laboratorio.
 
 - **Qué pedí:** que revisara la estructura del proyecto creado con Vite y pusiera los estilos para el laboratorio.
 - **Laboratorio 2:** le pedí a Claude que me guiara en las secciones 03-08 a 03-11: los manejadores de eventos, el state en `App` con `onAnswer`, los props `checked`/`value` y `Panel` con `useId`. Revisé el código, lo probé en el navegador y tomé yo las capturas de React DevTools.
+Aunque se explicaba en el libro como hacer no entendi bien ":(    )"
