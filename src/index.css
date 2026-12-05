@@ -164,3 +164,14 @@ textarea:focus-visible,
 .button:hover {
   background: var(--accent-hover);
 }
+
+.button:disabled {
+  background: var(--muted);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.header-progress {
+  margin-top: 0.5rem;
+  font-weight: 600;
+}

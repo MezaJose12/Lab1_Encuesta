@@ -1,8 +1,8 @@
-const ChoiceOption = ({ questionId, option }) => {
+const ChoiceOption = ({ questionId, option, onAnswer }) => {
   const inputId = `question-${questionId}-${option.value}`;
 
   const handleChange = () => {
-    console.log("Elegiste", questionId, option.value);
+    onAnswer(questionId, option.value);
   };
 
   return (
